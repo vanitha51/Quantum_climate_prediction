@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pennylane
+scikit-learn
+pandas
+numpy
+python-multipart
